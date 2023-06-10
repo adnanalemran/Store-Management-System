@@ -30,3 +30,5 @@
 *.exe
 *.out
 *.app
+config.bat
+node_modules
